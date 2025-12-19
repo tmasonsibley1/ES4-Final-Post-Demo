@@ -1,0 +1,25 @@
+#inputs (Channel inputs)
+set_io -pullup yes rx_in 28
+set_io -pullup yes rst_n 36
+
+#outputs ()
+set_io -pullup no LD[6] 9
+set_io -pullup no LD[5] 6
+set_io -pullup no LD[4] 44
+set_io -pullup no LD[3] 48
+set_io -pullup no LD[2] 3
+set_io -pullup no LD[1] 47
+set_io -pullup no LD[0] 45
+
+set_io -pullup no LED0 19
+set_io -pullup no LED1 18
+
+set_io -pullup no i2s_bclk 35
+set_io -pullup no i2s_lrclk 32
+set_io -pullup no i2s_data 31
+
+
+
+set_io -pullup no M1 12
+
+
